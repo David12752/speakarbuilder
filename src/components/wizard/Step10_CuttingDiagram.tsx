@@ -5,6 +5,7 @@ import { calculateBoxDimensions, generateCutList, calculateSheetCount } from '@/
 import { motion } from 'framer-motion'
 import { Scissors } from 'lucide-react'
 import { AnimatedStep, StepHeader, StepBody, GlowStat } from '@/components/shared/StepWrapper'
+import { IllustrationCutting } from '@/components/shared/BreathingIllustrations'
 
 const SHEET_WIDTH = 122 // cm
 const SHEET_HEIGHT = 244 // cm
